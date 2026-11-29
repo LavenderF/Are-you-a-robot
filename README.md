@@ -1,6 +1,4 @@
-# Robot reCAPTCHA — Assembly Edition v5.0
-
-**256 stages. 256 checks. One certified robot.**
+# Robot reCAPTCHA
 
 An offline, single-file, reCAPTCHA-inspired parody game that reverses the ordinary challenge: instead of proving that you are human, prove that you can behave like a machine. Every stage presents a rule in **x86-64 / Intel-style assembly notation**; successful stages earn individual checkmarks. Clear all 256 stages to unlock a **personalized, downloadable PDF Certificate of Robotic Identity**.
 
